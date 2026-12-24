@@ -1,0 +1,12 @@
+{
+  "name": "sixlabs",
+  "description": "6Labs plugins for Claude (internal POC)",
+  "owner": { "name": "6Labs" },
+  "plugins": [
+    {
+      "name": "sixlabs",
+      "source": "./plugin",
+      "description": "Checked 4X game research for mobile game developers, with sources."
+    }
+  ]
+}
