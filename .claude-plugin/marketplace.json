@@ -1,7 +1,7 @@
 {
   "name": "sixlabs",
-  "description": "6Labs plugins for Claude (early test)",
-  "owner": { "name": "6Labs" },
+  "description": "6labs plugins for Claude (early test)",
+  "owner": { "name": "6labs" },
   "plugins": [
     {
       "name": "sixlabs",
