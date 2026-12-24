@@ -1,6 +1,6 @@
 ---
 name: start
-description: Answers mobile game design and market questions from 6Labs research. Use when someone is making or running a mobile game and asks about retention, benchmarks, first session, onboarding, timers, energy, alliances or guilds, shields, offers, pricing, ARPDAU, monetization or what other games in the genre do, especially 4X and strategy games. Also use when they say "Start 6Labs" mention 6Labs, or ask what the 6Labs plugin can do.
+description: Answers mobile game design and market questions from 6Labs research. Use when someone is making or running a mobile game and asks about retention, benchmarks, first session, onboarding, timers, energy, alliances or guilds, shields, offers, pricing, ARPDAU, monetization or what other games in the genre do, especially 4X and strategy games. Also use when they say "Start 6Labs", mention 6Labs, or ask what the 6Labs plugin can do.
 ---
 
 # 6Labs game research
