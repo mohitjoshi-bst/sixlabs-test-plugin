@@ -1,7 +1,7 @@
 {
   "name": "sixlabs",
-  "displayName": "6Labs (internal POC)",
-  "version": "0.1.1",
+  "displayName": "6Labs (early test)",
+  "version": "0.1.2",
   "description": "Game research for mobile game developers. Answers questions about retention, first session, timers, alliances and monetization in 4X games, with the source and strength of evidence for each answer.",
   "author": { "name": "6Labs", "url": "https://6labs.ai" },
   "license": "UNLICENSED"

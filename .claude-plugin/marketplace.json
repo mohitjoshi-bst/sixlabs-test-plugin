@@ -1,6 +1,6 @@
 {
   "name": "sixlabs",
-  "description": "6Labs plugins for Claude (internal POC)",
+  "description": "6Labs plugins for Claude (early test)",
   "owner": { "name": "6Labs" },
   "plugins": [
     {
