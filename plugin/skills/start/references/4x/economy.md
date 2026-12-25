@@ -1,0 +1,22 @@
+# 4X and strategy: economy, timers and progression
+
+Each finding was checked against its linked page by 6labs in December 2026.
+
+- **Whiteout Survival starts players rich: about 50,000 wood when early upgrades need 5,000 to 10,000, plus about 2,000 to 2,500 gems from the tutorial and early achievements.** Evidence: One analyst's observation (own play). Date: undated. Source: [Hatim Jamali, Whiteout Survival breakdown](https://hatimhjamali.github.io/hatim-jamali-portfolio/breakdown-whiteout.html)
+- **Speeding up a build in Whiteout Survival costs 5 to 10 gems early, when 1 to 5 minutes remain. Later it costs several hundred.** Evidence: One analyst's observation (own play). Date: undated. Source: [Hatim Jamali, Whiteout Survival breakdown](https://hatimhjamali.github.io/hatim-jamali-portfolio/breakdown-whiteout.html)
+- **Whiteout Survival lets players run one construction at a time.** Evidence: One analyst's observation (own play). Date: undated. Source: [Hatim Jamali, Whiteout Survival breakdown](https://hatimhjamali.github.io/hatim-jamali-portfolio/breakdown-whiteout.html)
+- **A one-time paid pack in Whiteout Survival permanently adds a second construction queue. A player guide calls it the best first purchase.** Evidence: Player guide. Date: April 2025. Source: [BlueStacks spending guide](https://bluestacks.com/blog/game-guides/white-out-survival/wos-spending-guide-en.html)
+- **Steel, which comes from exploration, limits building upgrades in Whiteout Survival for about the first 10 hours.** Evidence: One analyst's observation. Date: March 2024. Source: [Naavik, "The 4X Evolution of Century Games"](https://naavik.co/?p=23884)
+- **Kingshot opens its Age of Truegold upgrades only after a server has been running for 70 days.** Evidence: One analyst's observation. Date: unknown (page undated, covers 2025). Source: [Gamigion, Whiteout Survival and Kingshot comparison](https://www.gamigion.com/4x/)
+- **A Whiteout Survival player who pays nothing could collect about 80,000 gems in a month, worth about €95 in the store, one analyst estimated in March 2024.** Evidence: One analyst's observation. Date: published 2024-03-01. Source: [Naavik, The 4X Evolution of Century Games](https://naavik.co/deep-dives/four-x-evolution-2/)
+- **The Ants' seasonal Lost Island event runs on a separate map. Players start fresh there without losing progress in the main game, as of May 2022.** Evidence: One analyst's observation. Date: published 2022-05-26. Source: [GameRefinery, The New 4X Strategy Hit, The Ants, Stands Out With Its Unique Theme and Heavy Emphasis on Social Elements](https://www.gamerefinery.com/the-ants-stands-out-with-its-unique-theme-and-heavy-emphasis-on-social-elements/)
+- **The Ants' daily challenges change each day but repeat in the same weekly order, so players can plan which day to spend what, as of May 2022.** Evidence: One analyst's observation. Date: published 2022-05-26. Source: [GameRefinery, The New 4X Strategy Hit, The Ants, Stands Out With Its Unique Theme and Heavy Emphasis on Social Elements](https://www.gamerefinery.com/the-ants-stands-out-with-its-unique-theme-and-heavy-emphasis-on-social-elements/)
+- **VIP levels in 4X games often cost premium currency but give permanent benefits, such as higher production and extra building queues. This comes from an August 2021 analysis.** Evidence: One analyst's observation. Date: published 2021-08-24. Source: [GameRefinery, What Drives Success in 4X Strategy/SLG Games? Part 1](https://www.gamerefinery.com/what-drives-success-in-4x-strategy-slg-games-part-1/)
+- **Top War replaced the usual build and train menus with merging: two units of the same level combine into a better one. It still sold timer skips for gems in 2021.** Evidence: One analyst's observation. Date: published 2021-07-15. Source: [GameRefinery, Top War: Battle Game – a Quick Glimpse on the 4X Strategy Hit](https://www.gamerefinery.com/top-war-battle-game-a-quick-glimpse-on-the-4x-strategy-hit/)
+- **Limited-time event currencies let a 4X game add new ways to earn and spend without changing its main economy, according to a November 2020 genre report.** Evidence: One analyst's observation. Date: published 2020-11-12. Source: [GameRefinery, Strategy Game Features – Genre and Great Games Report Highlights](https://www.gamerefinery.com/strategy-game-features-genre-report/)
+
+## Known gaps
+
+6labs found no published research on these:
+
+- How long a build timer can be before players leave.
